@@ -30,3 +30,5 @@ read — aircraft in frame, recognisable terrain, target ring ahead, instruments
   audio, shots, main.
 
 Validated locally before submission.
+
+Validated locally before submission: screenshots re-shot headless, dossier verified.
