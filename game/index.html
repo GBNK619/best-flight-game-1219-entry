@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EMBERWING — Archipelago Courier. A sunset flight game: thread the delivery rings, mind your fuel, and bring the mail home.">
+<title>EMBERWING — Archipelago Courier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" tabindex="0"
+    aria-label="Emberwing flight game canvas. Use W and S for throttle, arrow keys or A and D to bank and pitch, P to pause, M to mute, R to restart."></canvas>
+  <p id="status" class="visually-hidden" role="status" aria-live="polite">Emberwing loaded. Press Enter to take off.</p>
+  <noscript><p class="noscript">Emberwing needs JavaScript to fly.</p></noscript>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
